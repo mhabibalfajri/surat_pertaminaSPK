@@ -1,0 +1,18 @@
+{
+    "name": "pertamina/surat-inspeksi",
+    "description": "Sistem Surat Inspeksi Otomatis Pertamina",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpword": "^1.0",
+        "setasign/fpdf": "^1.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
